@@ -4,8 +4,8 @@
     "notices": [],
     "merged": true,
     "ranges": {
-        "total": 348845,
-        "ipv4": 348845,
+        "total": 350383,
+        "ipv4": 350383,
         "ipv6": 0
     },
     "sources": [
@@ -14,7 +14,7 @@
             "formats": [
                 "p2p"
             ],
-            "ranges": 485474,
+            "ranges": 487755,
             "malformed": 0
         }
     ],
@@ -22,19 +22,19 @@
     "skipped": [],
     "files": {
         "blocklist.p2p": {
-            "bytes": 13137031,
-            "sha256": "7ddb3e28ccca4b04d2f5bb1b7065408b49ac40caabcd87800463b1eba24f69ea",
-            "ranges": 348845
+            "bytes": 13196073,
+            "sha256": "0b7d648a20a753b37e84cf41f0cd69c93eaf37f84d8ea94ccf9ee2262300037d",
+            "ranges": 350383
         },
         "blocklist.dat": {
-            "bytes": 17919669,
-            "sha256": "2cc346881e1dd56ce522f91190197de673b76ef8d2bacd80652da89bd01bb013",
-            "ranges": 348845
+            "bytes": 17997733,
+            "sha256": "9dbffdac220abc6cafbe2fef58355dbf1ece172d20545fce50b4140b7fc500a8",
+            "ranges": 350383
         },
         "blocklist.p2b": {
-            "bytes": 4272842,
-            "sha256": "47f1f020e0330431826765bdc164dbd798e9ed213c45d9fd83229107ecec9ecd",
-            "ranges": 348845
+            "bytes": 4291257,
+            "sha256": "02a75c486808a7293ecd2efd78ba06ab17110c0763452fbe4c2cd14f7bb4a906",
+            "ranges": 350383
         }
     }
 }
